@@ -33,4 +33,10 @@
 >[SOLEDAD - PA3 - INDIV - School Printing Service Calculator.py](q2/SOLEDAD_school_printing_service_calcu.py)
 >
 ### Programming Exercises
->[SOLEDAD - Programming Exercises Folder](q2/SOLEDAD_Programming_Exercises)
+>[SOLEDAD - Programming Exercises 1 Folder](q2/SOLEDAD_Programming_Exercises1)
+>
+>[SOLEDAD - Programming Exercises 2 Folder](q2/SOLEDAD_Programming_Exercises2)
+>
+>[SOLEDAD - Programming Exercises 3 Folder](q2/SOLEDAD_Programming_Exercises3)
+
+
